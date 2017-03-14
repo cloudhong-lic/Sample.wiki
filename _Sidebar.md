@@ -1,4 +1,4 @@
-[主页](https://github.com/cloudhong-lic/Sample/wiki/%E4%B8%BB%E9%A1%B5)
+[Home](https://github.com/cloudhong-lic/Sample/wiki)
 
 架构设计
 
